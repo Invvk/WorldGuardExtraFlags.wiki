@@ -1,11 +1,15 @@
-# Teleport Flags Usage
-when you set any of the [teleport flag](Flags#location-flags) you can either specify the coordinates `x,y,z` or you can type `here` to grab your current location.
-<br>
-- Some command examples: 
-  - `/rg flag region teleport-on-entry here`
-  - `/rg flag region teleport-on-entry 12,64,-12`
+# Set Flags Usage
+## Material Command Usage
+when you use any of the [material flags](Flags#material-set-flags), you need to provide the material name.
+<br> To add multiple blocks you simply separate them using a comma (`,`).
 
-# Command Flags Usage
+To get the list of materials please refer to [this link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+
+- Some command examples: 
+  - `/rg flag region allow-block-place stone`
+  - `/rg flag region deny-block-break coal_block,diamond_block`
+
+## Command Flags Usage
 when you set any of the [commands flag](Flags#command-set-flag) you can add a command (`/` is not needed).
 <br> To add multiple commands you simply separate them using a comma (`,`).
 <br> if it is required or you want to use the player's name in a command, you can use `%username%` placeholder.
@@ -14,7 +18,7 @@ when you set any of the [commands flag](Flags#command-set-flag) you can add a co
   - `/rg flag region console-command-on-entry feed %username%, heal %username%`
   - `/rg flag region command-on-exit tell Invvk goodbye`
 
-# Potion Effect flags Usage
+## Potion Effect flags Usage
 when you set any of the [potion effect flag](Flags#potion-effect-set-flags) you need to specify the name of the potion effect.
 <br> optionally and only got `give-effects` you can supply the `amplifier` (a number from 0 to 255) and `show Particles` (boolean `true` or `false`) option.
 
@@ -31,6 +35,13 @@ To get the potion effects please [click here](https://hub.spigotmc.org/javadocs/
 
 - don't do: 
   -  `/rg flag region blocked-effects speed 1 true` // this will throw an error
+
+# Teleport Flags Usage
+when you set any of the [teleport flag](Flags#location-flags) you can either specify the coordinates `x,y,z` or you can type `here` to grab your current location.
+<br>
+- Some command examples: 
+  - `/rg flag region teleport-on-entry here`
+  - `/rg flag region teleport-on-entry 12,64,-12`
 
 # Double Flags Usage
 When you use [double flags](Flags#double-flags), you will use decimals like `1.0` or `0.4`.
