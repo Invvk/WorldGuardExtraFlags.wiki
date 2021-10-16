@@ -1,0 +1,36 @@
+# Set Flags
+- **`allow-block-place`**: allow set of blocks to be placed.
+- **`allow-block-break`**: allow set of blocks to be broken.
+- **`deny-block-place`**: deny set of blocks to be placed.
+- **`deny-block-break`**: deny set of blocks to be broken.
+- **`give-effects`**: give effects on entry.
+- **`blocked-effects`**: remove effects on entry.
+- **`command-on-entry`**: make the player execute a command on entry.
+- **`command-on-exit`**: make the player execute a command on exit.
+- **`console-command-on-entry`**: make the console execute a command on entry.
+- **`console-command-on-exit`**: make the console execute a command on exit.
+
+# State Flags
+- **`worldedit`**: allow/deny word edit.
+- **`godmode`**: allow/deny god mode from xessentials.
+- **`fly`**: allow/deny fly.
+- **`frostwalker`**: allow/deny frostwalker enchantment from freezing the water.
+- **`nether-portals`**: allow/deny creation of portals inside the region.
+- **`glide`**: allow/deny gliding (using elytra) inside the region (it also works without elytra).
+- **`item-durability`**: allow/deny items to take damage (durability) inside the region.
+
+# Location Flags
+- **`teleport-on-entry`**: teleport player to a location on entry. (can be inside or outside the region)
+- **`teleport-on-exit`**: teleport player to a location on exit. (can be inside or outside the region)
+
+# Double Flags
+- ****`walk-speed`****: set walk speed on entry. (default is `0.2`)
+- **`fly-speed`**: set fly speed on entry. (default is `0.2`)
+
+# Boolean Flags
+- **`keep-inventory`**: if the player dies inside the region, should the player keep the inventory?
+- **`keep-exp`**: if the player dies inside the region, should the player keep exp?
+
+# String Flags
+- **`chat-prefix`**: chat prefix inside the region.
+- **`chat-suffix`**: chat suffix inside the region.
