@@ -1,5 +1,6 @@
 - stop the server if it is running.
 - install [WorldEdit](https://dev.bukkit.org/projects/worldedit) and [WorldGuard](https://dev.bukkit.org/projects/worldguard) if you haven't already.
+- (**`OPTIONAL`**) You can install [EssentialsX](https://essentialsx.net/downloads.html?branch=stable).
 - install the plugin.
 - drop the plugins inside the `/plugins/` folder.
 - start the server.
