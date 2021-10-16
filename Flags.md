@@ -1,10 +1,13 @@
 # Set Flags
+## Material Set Flags
 - **`allow-block-place`**: allow set of blocks to be placed.
 - **`allow-block-break`**: allow set of blocks to be broken.
 - **`deny-block-place`**: deny set of blocks to be placed.
 - **`deny-block-break`**: deny set of blocks to be broken.
+## Potion Effect Set Flags
 - **`give-effects`**: give effects on entry.
 - **`blocked-effects`**: remove effects on entry.
+## Command Set Flag
 - **`command-on-entry`**: make the player execute a command on entry.
 - **`command-on-exit`**: make the player execute a command on exit.
 - **`console-command-on-entry`**: make the console execute a command on entry.
