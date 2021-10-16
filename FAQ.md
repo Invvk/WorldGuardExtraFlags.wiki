@@ -1,0 +1,40 @@
+# How can you bypass a flag?
+
+- You can bypass any flag by using the following permission node:<br>
+`worldguard.region.bypass.<world>.<region>.<flag>`
+
+- If your permission plugin supports wildcars they can by used to block all custom flags in region using:<br>
+`worldguard.region.bypass.<world>.<region>.*`
+
+# Flag is not working
+- Please note that if you are **OP** you are bypassing every flag the plugin provides. This can look like the plugin is not working.
+
+- Make sure you do not have permissions for the following permission node:<br>
+`worldguard.region.bypass.<world>.<region>.<flag>`
+
+- Also make sure you have `use-player-move-event` set to **`true`** in WorldGuard config.
+
+# using multiple commands, potion effects, block..
+Yes, use a comma `,` to separate them.
+
+# Command contains commas
+ Wrap the command in quotation marks and it will be seen as one whole command.
+
+# Use the player's name in a command
+You can use the `%username%` placeholder. (only on [commands flag](Flags#command-set-flag))
+
+# A word about custom commands
+Custom commands do not work as they are not "real" commands. Using plugins like Skript where you can define your own commands are seen as "fake" commands and their existence is unknown.
+
+# Default value for fly-speed/walk-speed
+default value is `0.2`
+
+# using keep-inventory flag inventory gets duplicated
+This is not the plugins fault and some other plugin is conflicting with the flag.
+
+# give a player permission when they enter a region.
+You should NEVER in any situation to use command-on-entry flag's to give out permissions. Instead, you should use the following extension for [LuckPerms](https://github.com/LuckPerms/ExtraContexts)
+
+# I need help, where can I find you?
+you can join my [discord server](https://discord.gg/xcFJvXYsnD) to receive help
+
