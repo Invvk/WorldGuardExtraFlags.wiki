@@ -1,0 +1,9 @@
+- stop the server if it is running.
+- install [WorldEdit](https://dev.bukkit.org/projects/worldedit) and [WorldGuard](https://dev.bukkit.org/projects/worldguard) if you haven't already.
+- install the plugin.
+- drop the plugins inside the `/plugins/` folder.
+- start the server.
+
+it is also worth mentioning that you can use [FAWE](https://www.spigotmc.org/resources/fast-async-worldedit.13932/) instead of [WorldEdit](https://dev.bukkit.org/projects/worldedit).
+
+**NOTE: DO NOT USE `/RELOAD` or it will break the plugin and other plugins like WorldGuard**
