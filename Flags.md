@@ -21,6 +21,7 @@
 - **`nether-portals`**: allow/deny creation of portals inside the region.
 - **`glide`**: allow/deny gliding (using elytra) inside the region (it also works without elytra).
 - **`item-durability`**: allow/deny items to take damage (durability) inside the region.
+- **`villager-trade`**: allow/deny villager trade inside the region.
 
 # Location Flags
 - **`teleport-on-entry`**: teleport player to a location on entry. (can be inside or outside the region)
