@@ -33,7 +33,7 @@ default value is `0.2`
 This is not the plugins fault and some other plugin is conflicting with the flag.
 
 # give a player permission when they enter a region.
-You should NEVER in any situation to use command-on-entry flag's to give out permissions. Instead, you should use the following extension for [LuckPerms](https://github.com/LuckPerms/ExtraContexts)
+You should NEVER in any situation to use command-on-entry/command-on-exit etc... flag to give out permissions. Instead, you should use the following extension for [LuckPerms](https://github.com/LuckPerms/ExtraContexts)
 
 # I need help, where can I find you?
 you can join my [discord server](https://discord.gg/xcFJvXYsnD) to receive help
