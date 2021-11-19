@@ -37,7 +37,7 @@ To get the potion effects please [click here](https://hub.spigotmc.org/javadocs/
   -  `/rg flag region blocked-effects speed 1 true` // this will throw an error
 
 ## Entity Flags Usage
-when you set any of the [entity set flag](Flags#entity-set-flag) you need to specify the name of entity(s). <br>
+when you set any of the [entity flags](Flags#entity-set-flag) you need to specify the name of entity(s). <br>
 as always, you can add multiple entities using comma (**`,`**).
 
 To get the entities please [click here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).
