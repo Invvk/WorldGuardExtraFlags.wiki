@@ -36,6 +36,17 @@ To get the potion effects please [click here](https://hub.spigotmc.org/javadocs/
 - don't do: 
   -  `/rg flag region blocked-effects speed 1 true` // this will throw an error
 
+# Entity Flags Usage
+when you set any of the [entity set flag](Flags#entity-set-flag) you need to specify the name of entity(s). <br>
+as always, you can add multiple entities using comma (**`,`**).
+
+To get the entities please [click here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).
+
+- some command examples:
+  - `/rg flag region allow-entity-place boat`
+  - `/rg flag region allow-entity-place boat,minecart`
+  - `/rg flag region deny-entity-place boat`
+
 # Teleport Flags Usage
 when you set any of the [teleport flag](Flags#location-flags) you can either specify the coordinates `x,y,z` or you can type `here` to grab your current location.
 <br>
