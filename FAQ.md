@@ -15,7 +15,7 @@
 - Also make sure you have `use-player-move-event` set to **`true`** in WorldGuard config.
 
 # allow/deny entity place is not working
-make sure that you have set build and/or place-vehicle flag(s). also make sure to read [Flag not working](#flag-is-not-working) section.
+make sure that you have set build and/or place-vehicle flag(s) to allow. also make sure to read [Flag not working](#flag-is-not-working) section.
 
 # using multiple commands, potion effects, block..
 Yes, use a comma `,` to separate them.
