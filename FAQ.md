@@ -35,6 +35,9 @@ This is not the plugins fault and some other plugin is conflicting with the flag
 # give a player permission when they enter a region.
 You should NEVER in any situation to use command-on-entry/command-on-exit etc... flag to give out permissions. Instead, you should use the following extension for [LuckPerms](https://github.com/LuckPerms/ExtraContexts)
 
+# I'm getting a warning 'Could not save config.yml...', what do I do?
+this message shouldn't affect your server, nor it should affect the plugin. However, if you find it annoying update to `2.2.0` to completely remove this message.
+
 # I need help, where can I find you?
 you can join my [discord server](https://discord.gg/xcFJvXYsnD) to receive help
 
