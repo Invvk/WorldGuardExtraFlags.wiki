@@ -4,9 +4,15 @@
 - **`allow-block-break`**: allow set of blocks to be broken.
 - **`deny-block-place`**: deny set of blocks to be placed.
 - **`deny-block-break`**: deny set of blocks to be broken.
+
+## Entity Set Flag
+- **`allow-entity-place`**: allow set of entities to be placed.
+- **`deny-entity-place`**: deny set of entities to be placed.
+
 ## Potion Effect Set Flags
 - **`give-effects`**: give effects on entry.
 - **`blocked-effects`**: remove effects on entry.
+
 ## Command Set Flag
 - **`command-on-entry`**: make the player execute a command on entry.
 - **`command-on-exit`**: make the player execute a command on exit.
