@@ -1,4 +1,3 @@
-
 - **[Home](https://github.com/Invvk/WorldGuardExtraFlags/wiki)**
 - **[Installation](https://github.com/Invvk/WorldGuardExtraFlags/wiki/Installation)**
 - **[Commands Usage](https://github.com/Invvk/WorldGuardExtraFlags/wiki/Commands-Usage)**
