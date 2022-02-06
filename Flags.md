@@ -40,6 +40,7 @@
 # Boolean Flags
 - **`keep-inventory`**: if the player dies inside the region, should the player keep the inventory?
 - **`keep-exp`**: if the player dies inside the region, should the player keep exp?
+- **`disable-collision`**: disable player collision, players won't be able to push each other inside the region anymore.
 
 # String Flags
 - **`chat-prefix`**: chat prefix inside the region.
