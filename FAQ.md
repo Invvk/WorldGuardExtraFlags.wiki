@@ -44,3 +44,8 @@ this message shouldn't affect your server, nor it should affect the plugin. Howe
 # I need help, where can I find you?
 you can join my [discord server](https://discord.gg/xcFJvXYsnD) to receive help
 
+<div align="center">
+
+[![Discord Server](https://discordapp.com/api/guilds/892834164448063489/widget.png?style=banner3)](https://discord.gg/xcFJvXYsnD)
+
+</div>
