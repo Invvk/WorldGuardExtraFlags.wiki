@@ -1,4 +1,12 @@
+<div align="center">
+
+[![Discord Server](https://discordapp.com/api/guilds/892834164448063489/widget.png?style=banner3)](https://discord.gg/xcFJvXYsnD)
+
+</div>
+
 # Set Flags
+A set flag is a flag that can hold more than 1 value. In a simpler terms, a list of values.
+
 ## Material Set Flags
 - **`allow-block-place`**: allow set of blocks to be placed.
 - **`allow-block-break`**: allow set of blocks to be broken.
