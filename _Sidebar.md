@@ -3,3 +3,4 @@
 - **[Commands Usage](https://github.com/Invvk/WorldGuardExtraFlags/wiki/Commands-Usage)**
 - **[Flags Information](https://github.com/Invvk/WorldGuardExtraFlags/wiki/Flags)**
 - **[FAQ](https://github.com/Invvk/WorldGuardExtraFlags/wiki/FAQ)**
+  - **[Signs Guide](https://github.com/Invvk/WorldGuardExtraFlags/wiki/signs)**
