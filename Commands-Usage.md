@@ -81,3 +81,9 @@ when you use [state flags](Flags#state-flags), your response are limited to `den
 - Some command examples: 
   - `/rg flag region worldedit allow`
   - `/rg flag region godmode deny`
+
+
+<div align="center">
+
+[![Discord Server](https://discordapp.com/api/guilds/892834164448063489/widget.png?style=banner3)](https://discord.gg/xcFJvXYsnD)
+</div>
