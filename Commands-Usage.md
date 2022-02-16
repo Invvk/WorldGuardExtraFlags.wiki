@@ -1,4 +1,19 @@
 # Set Flags Usage
+`Set flags` are a flags that can hold more than 1 value, a list of values. <br>
+Current set types this plugin uses:
+ - Material (Blocks, `STONE`,`REDSTONE_BLOCK`, etc...)
+ - Commands
+ - Potion Effects
+ - Entities
+
+if you still have extra questions or you don't understand what was written, don't hesitate to join our [discord](https://discord.gg/xcFJvXYsnD)
+
+<div align="left">
+
+[![Discord Server](https://discordapp.com/api/guilds/892834164448063489/widget.png?style=banner3)](https://discord.gg/xcFJvXYsnD)
+
+</div>
+
 ## Material Command Usage
 when you use any of the [material flags](Flags#material-set-flags), you need to provide the material name.
 <br> To add multiple blocks you simply separate them using a comma (`,`).
@@ -81,9 +96,3 @@ when you use [state flags](Flags#state-flags), your response are limited to `den
 - Some command examples: 
   - `/rg flag region worldedit allow`
   - `/rg flag region godmode deny`
-
-
-<div align="center">
-
-[![Discord Server](https://discordapp.com/api/guilds/892834164448063489/widget.png?style=banner3)](https://discord.gg/xcFJvXYsnD)
-</div>
