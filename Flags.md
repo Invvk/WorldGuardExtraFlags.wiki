@@ -16,6 +16,10 @@ A set flag is a flag that can hold more than 1 value. In a simpler terms, a list
 ## Entity Set Flag
 - **`allow-entity-place`**: allow set of entities to be placed.
 - **`deny-entity-place`**: deny set of entities to be placed.
+- **`allow-entity-damage`**: allow set of entities to be damaged.
+- **`deny-entity-damage`**: prevent set of entities from being damaged.
+- **`allow-entity-destroy`**: allow set of entities to be destroyed.
+- **`deny-entity-destroy`**: prevent set of entities from being destroyed.
 
 ## Potion Effect Set Flags
 - **`give-effects`**: give effects on entry.
