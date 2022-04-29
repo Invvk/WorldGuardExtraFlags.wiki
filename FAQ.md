@@ -17,6 +17,8 @@
 # allow/deny entity place is not working
 make sure that you have set build and/or place-vehicle flag(s) to allow. also make sure to read [Flag not working](#flag-is-not-working) section.
 
+**THIS IS NO LONGER NEEDED IN WGEF 2.5+**
+
 # using multiple commands, potion effects, block..
 Yes, use a comma `,` to separate them.
 
